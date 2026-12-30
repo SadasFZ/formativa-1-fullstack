@@ -1,0 +1,7 @@
+* { box-sizing: border-box; }
+html, body { min-height: 100%; margin: 0; }
+body {
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  background: radial-gradient(ellipse at 90% 0%, #242044 0%, transparent 42%), #0c0d16;
+  color: #e8eaf4;
+}

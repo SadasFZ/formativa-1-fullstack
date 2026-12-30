@@ -17,8 +17,7 @@ export const listCategories = async (_req, res) => {
 };
 export const getCategory = async (req, res) => {
   if (!idOf(req.params.id)) return res.status(400).json({ error: 'ID inválido' });
-  try {
-    const category = await Category.findByPk(req.params.id, { include: [{ model: Product, as: 'products' }] });
+  try {const category = await Category.findByPk(req.params.id, { include: [{ model: Product, as: 'products' }] });
     return category ? res.json(category) : res.status(404).json({ error: 'Categoría no encontrada' });
   } catch (error) { return invalid(res, error); }
 };
